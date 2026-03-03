@@ -1,0 +1,61 @@
+.news-card {
+    background: #ffffff;
+    border: 1px solid #e0e6ed;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    /* Убираем justify-content: space-between, чтобы контролировать отступы точнее */
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+    min-height: 320px; /* Немного увеличим для стабильности */
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    border-color: #3498db;
+}
+
+.news-card h2 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    height: 3.5rem; 
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.news-card p {
+    font-size: 0.95rem;
+    color: #5d6d7e;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.news-card span {
+    align-self: flex-start;
+    background: #ebf5ff;
+    color: #3498db;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: auto; 
+    
+    transition: all 0.3s ease;
+}
+
+.news-card:hover span {
+    background: #3498db;
+    color: #fff;
+}
